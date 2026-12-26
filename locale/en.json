@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MCP Manager",
+    "description": "Monitor MCP server health, test connections, and restart servers from a sidebar panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}

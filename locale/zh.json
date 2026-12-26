@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MCP 管理器",
+    "description": "在侧边栏面板中查看 MCP 服务器健康状态、测试连接并重启服务器。",
+    "detail": "docs/DETAIL.md"
+  }
+}
